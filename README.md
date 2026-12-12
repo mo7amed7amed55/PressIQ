@@ -9,6 +9,9 @@ When the evidence is weak or the question is out of scope, it says so instead of
 
 Everything runs locally with open-source models. No paid API and no data leaves the machine.
 
+🌐 **Frontend preview:** [pressiq-project.vercel.app](https://pressiq-project.vercel.app/)
+(the hosted page is the UI only, so the chat answers when the backend below is running locally)
+
 ---
 
 ## ✨ Features
