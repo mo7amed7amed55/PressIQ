@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Runtime output (regenerated on startup / per user)
+backend/output/*
+!backend/output/.gitkeep
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Secrets & local config
+.env
+.env.*
+
+# Archives and OS files
+*.zip
+.DS_Store
+Thumbs.db
